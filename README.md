@@ -14,7 +14,7 @@ An optional content-preparation step could help with pasted or opened text that 
 
 The first prototype is a browser-based Markdown preview. It does not yet include Tauri, Python, or speech generation.
 
-To try it, install Node.js, then run `npm install` and `npm run dev`. Open the local address printed in the terminal. The included sample loads automatically; use **Open Markdown** to choose another local file. Run `npm run build` to check the Svelte components and create a production build.
+To try it, install a supported Node.js version (20.19+, 22.12+, or 24+), then run `npm install` and `npm run dev`. Open the local address printed in the terminal. The included sample loads automatically; use **Open file** to choose another local file. Run `npm run build` to check the Svelte components and create a production build.
 
 | Component | Technology |
 |---|---|
