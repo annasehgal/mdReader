@@ -1,0 +1,40 @@
+:root { font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif; color: #172f3e; background: #edf3f5; font-synthesis: none; line-height: 1.6; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.topbar { height: 72px; padding: 0 max(1.5rem, calc((100% - 1120px) / 2)); display: flex; align-items: center; justify-content: space-between; background: #fff; border-bottom: 1px solid #d9e4e8; }
+.brand { display: flex; align-items: center; gap: .7rem; font-weight: 700; letter-spacing: -.03em; font-size: 1.1rem; }
+.brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: #255c75; color: white; font-size: 1.2rem; line-height: 1; }
+.topbar-note, .workspace-footer { color: #637b87; font-size: .85rem; }
+.workspace { max-width: 960px; margin: 0 auto; padding: 4rem 1.5rem; }
+.workspace-heading { display: flex; align-items: end; justify-content: space-between; gap: 1.5rem; margin-bottom: 1.7rem; }
+.workspace-heading h1 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.15; letter-spacing: -.045em; }
+.workspace-heading p { margin: .55rem 0 0; color: #637b87; }
+.open { flex-shrink: 0; display: inline-flex; align-items: center; gap: .5rem; background: #255c75; color: white; padding: .7rem 1rem; border-radius: .45rem; font-weight: 600; cursor: pointer; }
+.open:hover { background: #19485e; }
+.open:focus-within { outline: 3px solid #6eabbc; outline-offset: 3px; }
+.open input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.document { background: white; border: 1px solid #d4e1e6; border-radius: .7rem; overflow: hidden; box-shadow: 0 12px 35px #31596c0c; }
+.document-bar { display: flex; align-items: center; gap: .65rem; padding: .9rem 1.5rem; border-bottom: 1px solid #e1e9ec; font-size: .85rem; }
+.document-icon { color: #3a8198; font-size: 1.2rem; }
+.filename { font-weight: 600; overflow-wrap: anywhere; }
+.document-type { margin-left: auto; color: #637b87; }
+article { max-width: 720px; padding: 2.5rem clamp(1.5rem, 5vw, 4rem) 4rem; color: #293f49; overflow-wrap: anywhere; }
+article h1, article h2, article h3 { color: #172f3e; line-height: 1.25; letter-spacing: -.025em; }
+article h1 { font-size: 2rem; margin: 0 0 1.25rem; }
+article h2 { margin-top: 2rem; font-size: 1.3rem; }
+article a { color: #195f7d; }
+article blockquote { margin: 1.5rem 0; padding: .1rem 1rem; border-left: 3px solid #79b2c0; color: #4f6b76; background: #f4f9fa; }
+pre { overflow-x: auto; background: #f1f6f7; padding: 1rem; }
+img { max-width: 100%; }
+table { border-collapse: collapse; display: block; overflow-x: auto; }
+th, td { border: 1px solid #d5e2e6; padding: .5rem .8rem; text-align: left; }
+th { background: #f1f7f8; }
+.error { color: #9b3030; margin: 1rem 1.5rem; }
+.workspace-footer { text-align: center; margin-top: 1.25rem; }
+@media (max-width: 600px) {
+  .topbar { height: 64px; }
+  .topbar-note { display: none; }
+  .workspace { padding-top: 2.5rem; }
+  .workspace-heading { align-items: start; flex-direction: column; }
+  .document-type { display: none; }
+}
